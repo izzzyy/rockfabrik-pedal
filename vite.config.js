@@ -2,9 +2,12 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: '/rockfabrik-pedal/',
+
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
+
       manifest: {
         name: 'Rockfabrik Tone Pedal',
         short_name: 'Rockfabrik',
@@ -12,10 +15,12 @@ export default defineConfig({
         theme_color: '#0b0b0d',
         background_color: '#0b0b0d',
         display: 'standalone',
-        start_url: '/',
+        start_url: '/rockfabrik-pedal/',
+        scope: '/rockfabrik-pedal/',
+
         icons: [
           {
-            src: '/icon.svg',
+            src: '/rockfabrik-pedal/icon.svg',
             sizes: 'any',
             type: 'image/svg+xml',
             purpose: 'any maskable'
