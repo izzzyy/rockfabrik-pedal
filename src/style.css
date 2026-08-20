@@ -15,3 +15,17 @@ button { border: 0; border-radius: 11px; padding: 13px 16px; font-weight: 800; c
 .load { width: 100%; background: white; color: #111; margin-top: 3px; }
 .disabled { opacity: .3; }
 .status { margin-top: 15px; padding: 13px; background: #121216; border-radius: 12px; color: #888; font-size: 13px; }
+.brand-header {
+  margin-bottom: 28px;
+}
+
+.brand-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  max-height: 80px;
+  object-fit: contain;
+  object-position: left center;
+  margin: 0 0 18px 0;
+  filter: invert(1);
+}
