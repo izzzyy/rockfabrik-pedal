@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0b0d; color: white; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; }
+.app { max-width: 680px; margin: auto; padding: 28px 20px 40px; }
+.brand { color: #777; font-size: 11px; letter-spacing: 3px; }
+h1 { font-size: 36px; margin: 5px 0 24px; }
+.pedal-card, .card { background: #17171b; border-radius: 18px; padding: 18px; margin-bottom: 12px; }
+.pedal-card { display: flex; justify-content: space-between; align-items: center; }
+.label { display: block; color: #777; font-size: 11px; letter-spacing: 2px; margin-bottom: 7px; }
+strong { display: block; font-size: 20px; }
+small { display: block; color: #888; margin-top: 5px; }
+button { border: 0; border-radius: 11px; padding: 13px 16px; font-weight: 800; cursor: pointer; }
+#connect { background: white; color: #111; }
+.secondary { width: 100%; margin-top: 16px; background: #29292e; color: white; }
+.section-title { color: #777; font-size: 11px; letter-spacing: 2px; margin: 25px 0 12px; }
+.load { width: 100%; background: white; color: #111; margin-top: 3px; }
+.disabled { opacity: .3; }
+.status { margin-top: 15px; padding: 13px; background: #121216; border-radius: 12px; color: #888; font-size: 13px; }
